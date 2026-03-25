@@ -3,8 +3,8 @@ services:
     image: mysql:8.0
     container_name: mysql_container
     environment:
-      MYSQL_ROOT_PASSWORD: Ap27@7054
-      MYSQL_DATABASE: devopscse
+      MYSQL_ROOT_PASSWORD: ENTER YOUR MYSQL PASSWORD
+      MYSQL_DATABASE: ENTER YOUR DATABASE NAME
     ports:
       - "3307:3306"
 
@@ -15,8 +15,8 @@ services:
       - "8085:8085"
     environment:
       SPRING_DATASOURCE_URL: jdbc:mysql://mysqldb:3306/devopscse
-      SPRING_DATASOURCE_USERNAME: root
-      SPRING_DATASOURCE_PASSWORD: Ap27@7054
+      SPRING_DATASOURCE_USERNAME: ENTER YOUR MYSQL USERNAME
+      SPRING_DATASOURCE_PASSWORD: ENTER YOUR MYSQL PASSWORD
     depends_on:
       - mysqldb
     restart: always
