@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<form th:object="${cseform}" th:action="@{/register}" method="POST">
+<input type="number" th:field="*{id}" placeholder="ENTER NUMBER">
+<input type="text" th:field="*{name}" placeholder="ENTER NAME">
+<input type="text" th:field="*{branch}" placeholder="ENTER BRANCH">
+<input type="text" th:field="*{college}" placeholder="ENTER COLLEGE">
+<input type="text" th:field="*{city}" placeholder="ENTER CITY">
+<input type="submit" >
+</form>
+</body>
+</html>
